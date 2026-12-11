@@ -2,7 +2,7 @@
 telegrambots = '10.2.0'
 springBoot = '4.1.2'
 springDependencyManagement = '1.1.7'
-gradleGitProperties = '4.0.1'
+gradleGitProperties = '4.0.2'
 sonarqube = '7.4.0.8496'
 
 [libraries]
